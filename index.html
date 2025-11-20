@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Jogo Adivinhação</title>
+</head>
+
+<body>
+    <header>
+        <h1>JOGO DE ADIVINHAÇÃO</h1>
+    </header>
+    <main>
+        <section class="sec-intro">
+            <h2>Sobre o Jogo</h2>
+            <div class="container">
+
+                <p>Entre um valor de 1 a 100 para jogar.</p>
+                <p>Você tem 8 tentativas acertar o número correto.</p>
+                <p>Ao acertar o número de tentativas é resetado, a pontuação aumenta e o jogo recomeça.</p>
+            </div>
+        </section>
+        <section class="sec-board">
+            <h2>Quadro do Jogador</h2>
+            <div class="container">
+                <p>Pontuação: <span id="campoPontuacao"></span></p>
+                <p>Tentativas: <span id="campoTentativas"></span></p>
+                <p>Dicas: <span id="campoDicas"></span></p>
+            </div>
+        </section>
+        <section class="sec-form">
+            <h2>Área do Jogador</h2>
+            <form action="" method="post" id="formulario">
+                <div class="formGroup">
+                    <label for="userTentativa">Número </label>
+                    <input type="number" step="1" min="1" max="100" name="numeroUsuario" required>
+
+                </div>
+                <button type="submit">Chutar</button>
+
+            </form>
+        </section>
+    </main>
+    <footer>
+
+
+        <h3>Feito por: <span>Raul Pereira</span></h3>
+        
+        <a href="https://github.com/RaulFSP" target="_blank" aria-label="GitHub">GitHub</a>
+    </footer>
+    <script src="index.js"></script>
+</body>
+
+</html>

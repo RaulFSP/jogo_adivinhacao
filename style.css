@@ -1,0 +1,198 @@
+@import url('https://fonts.googleapis.com/css2?family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap');
+
+:root {
+    --fonte: "Source Code Pro", arial;
+    --cor-1: #968732;
+    --cor-2: #eff6ee;
+    --cor-3: #3f4738;
+    --cor-4: #4c5844;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: var(--fonte);
+    font-weight: 600;
+    background-color: var(--cor-4);
+
+}
+
+header {
+    background-color: var(--cor-3);
+    text-align: center;
+    color: var(--cor-2);
+    border-bottom: 2px solid var(--cor-1);
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+h2 {
+    color: var(--cor-2);
+    background-color: var(--cor-4);
+    border-radius: 2rem;
+    margin: 1rem;
+    padding: 0.5rem;
+    border: 1px solid var(--cor-2);
+}
+
+p {
+    color: var(--cor-2);
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    max-width: 1140px;
+    width: 100%;
+    margin: 2rem auto;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    height: 80vh;
+    box-sizing: border-box;
+}
+
+@media (max-width:992px) {
+    main {
+        width: 960px;
+    }
+}
+
+@media (max-width:768px) {
+    main {
+        width: 720px;
+    }
+}
+
+.sec-intro,
+.sec-board,
+.sec-form {
+    background-color: var(--cor-3);
+    text-align: center;
+    width: 100%;
+
+    border: 2px solid var(--cor-1);
+    line-height: 2rem;
+    padding: 1rem;
+
+}
+
+.sec-intro>h2::before {
+    content: "📖 ";
+
+}
+
+.sec-intro>h2::after {
+    content: " 📖";
+}
+
+.sec-board>h2::before {
+    content: "🎲 ";
+
+}
+
+.sec-board>h2::after {
+    content: " 🎲";
+}
+
+.sec-form>h2::before {
+    content: "👾 ";
+
+}
+
+.sec-form>h2::after {
+    content: " 👾";
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+form {
+    font-size: 1.5rem;
+
+}
+
+.formGroup {
+    display: flex;
+    flex-direction: row;
+    margin: 3rem auto;
+    border: 1px solid var(--cor-2);
+    width: 90%;
+}
+
+.formGroup>label {
+    width: 25%;
+    background-color: var(--cor-4);
+    color: var(--cor-2);
+}
+
+.formGroup>input {
+    width: 75%;
+    color: black;
+    font-size: 1.5rem;
+    background-color: var(--cor-2);
+    border: none;
+    text-align: center;
+}
+
+form>button {
+    display: block;
+    font-size: 1.5rem;
+    margin: 1rem auto;
+    width: 50%;
+    padding: 0.5rem;
+    border-radius: 1rem;
+    border: 1px solid var(--cor-1);
+    background-color: var(--cor-4);
+    color: var(--cor-2);
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+form>button:hover {
+    background-color: var(--cor-1);
+    border: 1px solid var(--cor-2);
+
+}
+
+footer {
+    background-color: var(--cor-3);
+    text-align: center;
+
+    color: var(--cor-2);
+    border-top: 2px solid var(--cor-1);
+
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    height: 10vh;
+    justify-content: center;
+}
+
+footer>a {
+    text-decoration: none;
+    color: var(--cor-1);
+}
+
+footer>a:hover {
+    color: var(--cor-4);
+}
+
+#campoPontuacao,
+#campoTentativas,
+#campoDicas {
+    color: var(--cor-1);
+    font-weight: bold;
+
+}
